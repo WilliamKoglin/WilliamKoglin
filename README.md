@@ -17,9 +17,30 @@
 
 ### Up close
 
-<a href="one5solverfullstack.onrender.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=0&r=15SolverFullStack&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=0&r=15SolverFullStack&mode=dark&v=2026-11-11" width="49%" alt="15SolverFullStack: " /></picture></a> <a href="https://github.com/WilliamKoglin/flightBufferModel"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=1&r=flightBufferModel&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=1&r=flightBufferModel&mode=dark&v=2026-11-11" width="49%" alt="flightBufferModel: " /></picture></a>
-<a href="https://github.com/WilliamKoglin/revroutes"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=2&r=revroutes&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=2&r=revroutes&mode=dark&v=2026-11-11" width="49%" alt="revroutes: " /></picture></a> <a href="https://github.com/WilliamKoglin/howdyhackgigem123"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=3&r=howdyhackgigem123&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=3&r=howdyhackgigem123&mode=dark&v=2026-11-11" width="49%" alt="howdyhackgigem123: " /></picture></a>
-
+<a href="https://one5solverfullstack.onrender.com">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=0&r=15SolverFullStack&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=0&r=15SolverFullStack&mode=dark&v=2026-11-11" width="49%" alt="15 Solver" />
+  </picture>
+</a>
+<a href="https://github.com/WilliamKoglin/revroutes">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=1&r=revroutes&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=1&r=revroutes&mode=dark&v=2026-11-11" width="49%" alt="RevRoutes" />
+  </picture>
+</a>
+<a href="https://github.com/WilliamKoglin/personal-webapp">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=2&r=personal-webapp&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=2&r=personal-webapp&mode=dark&v=2026-11-11" width="49%" alt="Personal Webapp" />
+  </picture>
+</a>
+<a href="https://github.com/WilliamKoglin/product-forge">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=3&r=product-forge&mode=light&v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=3&r=product-forge&mode=dark&v=2026-11-11" width="49%" alt="Product Forge" />
+  </picture>
+</a>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=williamkoglin&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/atlas-log?username=williamkoglin&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
