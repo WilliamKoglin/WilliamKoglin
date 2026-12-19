@@ -8,13 +8,6 @@
   <img src="https://www.gitskins.com/api/section/map-legend?username=williamkoglin&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
 
-<a href="https://github.com/williamkoglin">GitHub</a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=williamkoglin&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=williamkoglin&mode=dark&v=2026-11-11" width="100%" alt="About William Koglin: Open-source maintainer" />
-</picture>
-
 ### Up close
 
 <a href="https://one5solverfullstack.onrender.com">
