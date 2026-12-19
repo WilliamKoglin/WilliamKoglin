@@ -24,13 +24,13 @@
   </picture>
 </a>
 <a href="https://github.com/WilliamKoglin/revroutes">
-  <img src="./revroutes.png" width="49%" alt="RevRoutes" />
+  <img src="./README-projects/revroutes.png" width="49%" alt="RevRoutes" />
 </a>
 <a href="https://personalwebapp-frontend.onrender.com/">
-  <img src="./personal-webapp.jpg" width="49%" alt="Personal Webapp" />
+  <img src="./README-projects/personal-webapp.jpg" width="49%" alt="Personal Webapp" />
 </a>
 <a href="https://github.com/GuerraXe/Product-Forge">
-  <img src="./product-forge.png" width="49%" alt="Product Forge" />
+  <img src="./README-projects/product-forge.png" width="49%" alt="Product Forge" />
 </a>
 
 <picture>
