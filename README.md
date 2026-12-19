@@ -24,23 +24,15 @@
   </picture>
 </a>
 <a href="https://github.com/WilliamKoglin/revroutes">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=1&r=revroutes&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=1&r=revroutes&mode=dark&v=2026-11-11" width="49%" alt="RevRoutes" />
-  </picture>
+  <img src="./revroutes.png" width="49%" alt="RevRoutes" />
 </a>
-<a href="https://github.com/WilliamKoglin/personal-webapp">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=2&r=personal-webapp&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=2&r=personal-webapp&mode=dark&v=2026-11-11" width="49%" alt="Personal Webapp" />
-  </picture>
+<a href="https://personalwebapp-frontend.onrender.com/">
+  <img src="./personal-webapp.jpg" width="49%" alt="Personal Webapp" />
 </a>
-<a href="https://github.com/WilliamKoglin/product-forge">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=3&r=product-forge&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=williamkoglin&i=3&r=product-forge&mode=dark&v=2026-11-11" width="49%" alt="Product Forge" />
-  </picture>
+<a href="https://github.com/GuerraXe/Product-Forge">
+  <img src="./product-forge.png" width="49%" alt="Product Forge" />
 </a>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=williamkoglin&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/atlas-log?username=williamkoglin&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
